@@ -1,5 +1,5 @@
 
-# 📊 Digital Financial Product & Transaction Performance Analytics
+# Digital Financial Product & Transaction Performance Analytics
 
 ## 📌 Project Overview
 This project focuses on analyzing the business and transaction performance of digital financial products 
