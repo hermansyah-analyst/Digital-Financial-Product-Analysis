@@ -1,6 +1,9 @@
 
 # Digital Financial Product & Transaction Performance Analytics
 
+**Dashboard:**
+<img width="1717" height="752" alt="dahboard pegadaian" src="https://github.com/user-attachments/assets/59596eb3-1a9d-40fa-9625-791aa20c085f" />
+
 ## 📌 Project Overview
 This project focuses on analyzing the business and transaction performance of digital financial products 
 (QRIS, Top Up, Bill Payment, Loan Revenue, Gold Savings, and Money Transfer). 
@@ -35,16 +38,4 @@ stable overall platform traffic.
   * Applied transparent data disclaimers to ensure executive reporting accuracy.
 
 ### 📌 RESULT
-**Raw Data Condition:**
-<img width="1017" height="567" alt="image" src="https://github.com/user-attachments/assets/b7bd416b-33dd-4124-bb37-0f07981fc92e" />
-
-**Querying using SQL:**
-<img width="442" height="642" alt="image" src="https://github.com/user-attachments/assets/5ef0400a-1c17-40c7-8287-f18add4a3da7" />
-
-**Study Case Bussiness Analytical:**
-<img width="436" height="602" alt="image" src="https://github.com/user-attachments/assets/2709e0d2-48b5-429b-91c4-1c38e694c8db" />
-
-**Dashboard:**
-<img width="1142" height="510" alt="image" src="https://github.com/user-attachments/assets/ac4d8fb9-7225-4ade-8683-bab127af486b" />
-
 **The Link Demo:** https://datastudio.google.com/reporting/7c185489-2bd4-46cd-8e98-c0fca308fe83
