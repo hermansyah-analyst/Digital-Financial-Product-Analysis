@@ -1,7 +1,6 @@
 
 # Digital Financial Product & Transaction Performance Analytics
 
-**Dashboard:**
 <img width="1717" height="752" alt="dahboard pegadaian" src="https://github.com/user-attachments/assets/59596eb3-1a9d-40fa-9625-791aa20c085f" />
 
 ## 📌 Project Overview
